@@ -1,78 +1,153 @@
 # Awesome-Business-Process-Management-Mining
 
-# Top Business Process Management (BPM) & Process Mining Ecosystem
-
-<div align="center">
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-[![Awesome](https://awesome.re)](https://github.com)
-[![GitHub_Stars](https://shields.io)](https://github.com)
-[![GitHub forks](https://shields.io)](https://github.com)
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-[![License: MIT](https://shields.io)](LICENSE)
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-</div>
-
----
-
-# 🚀 Awesome Business Process Management & Mining
-
-> 🌟 A curated directory of leading enterprise Process Mining & Process Intelligence platforms, low-code BPM workflow suites, open-source BPMN 2.0 / DMN execution engines, Python/Java process mining libraries (`PM4Py`, `ProM`, `Apromore`), and visual BPMN modelers for **Process Discovery & Conformance Checking**, **Workflow Orchestration**, and **AI-Driven Operational Automation**.
-
----
-
-## 📌 Overview
-
-As enterprises combine empirical event-log discovery (**Process Mining & Task Mining**) with executable workflow orchestration (**BPMN 2.0 / DMN / CMMN**), **Business Process Management (BPM) & Process Mining** reveals hidden bottlenecks across ERP/CRM event logs and automates end-to-end order-to-cash, procure-to-pay, and customer onboarding processes.
-
-This repository tracks the end-to-end BPM and process mining stack:
-- ☁️ **SaaS / Hosted Platforms**: Enterprise Process Mining & Process Intelligence leaders (**Celonis**, **SAP Signavio**, **IBM Process Mining**, **UiPath Process Mining**) and low-code BPM & workflow automation suites (**Pega Platform**, **Appian**, **Nintex Process Platform / Promapp**, **Pipefy**, **Kissflow**, **ProcessMaker**).
-- 🛠️ **Open-Source GitHub Projects**: Cloud-native BPMN 2.0 & DMN workflow engines (**Camunda / Zeebe**, **Flowable**, **Activiti**, **jBPM**, **Kogito**, **SpiffWorkflow**, **Imixs-Workflow**, **Bonita**), open-source process mining suites & Python libraries (**PM4Py**, **ProM**, **Apromore**, **bupaR**), and web BPMN/DMN visual modelers (**bpmn.io / bpmn-js**, **ELK**).
-- 📑 **Process & Event-Log Standards**: Open specifications (`BPMN 2.0`, `DMN 1.3`, `CMMN 1.1`, `XES — IEEE 1849`, `OCEL 2.0 — Object-Centric Event Logs`) enabling vendor-neutral process modeling, conformance checking, and multi-object process discovery.
-
----
-
-## 📑 Table of Contents
-
-- [💡 What is BPM & Process Mining?](#-what-is-bpm--process-mining)
-- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
-- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
-- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
-  - [Top Open-Source Repositories (Ranked by Stars)](#-top-open-source-repositories-ranked-by-stars)
-- [📈 Star History](#-star-history)
-- [💖 Support](#-support)
-- [🤝 How to Contribute](#-how-to-contribute)
-- [⚖️ Disclaimer](#️-disclaimer)
-
----
-
-## 💡 What is BPM & Process Mining?
-
-| Discipline / Layer | Core Standards & Models | Primary Focus |
-|:---|:---|:---|
-| **Process & Task Mining** | `XES`, `OCEL 2.0`, ERP/CRM Event Logs | 🔍 Reconstructing "as-is" process graphs from real IT system timestamps (`SAP`, `Salesforce`, `ServiceNow`) to detect rework loops, bottlenecks, and SLA breaches. |
-| **BPM & Workflow Automation** | `BPMN 2.0`, `DMN` Decision Tables, Case Mgmt | ⚙️ Designing, orchestrating, and automating human + system + AI agent workflows with approval routing, SLAs, and audit trails (`Camunda`, `Appian`, `Pega`). |
-| **Open-Source Process Mining & Engines** | `PM4Py`, `bpmn-js`, `Flowable`, `SpiffWorkflow` | 🛠️ Running self-hosted BPMN execution engines and Python/R process discovery algorithms (`Alpha Miner`, `Inductive Miner`, conformance checking) with full source control. |
-
----
-
-## 📊 Sector Overview & Market Dynamics
-
-> The combined global Business Process Management (BPM) and Process Mining software market exceeds **$20 billion** annually and is rapidly converging around **AI Agent Orchestration** and **Object-Centric Process Mining (OCPM)**. Enterprise process intelligence is led by **Celonis** ($13B valuation), **SAP Signavio**, **IBM Process Mining**, and **UiPath**, while **Pega Platform**, **Appian**, **Nintex**, **Pipefy**, **Kissflow**, and **ProcessMaker** power low-code workflow automation—and **Camunda**, **Flowable**, **bpmn-js**, and **PM4Py** anchor the open-source BPMN and process mining ecosystem.
-
----
-
-## ☁️ SaaS / Hosted Platforms
-
-Below is a detailed comparison of commercial SaaS platforms for Process Mining, Process Intelligence, and Business Process Management (BPM). Companies are **sorted by size (market cap/valuation/revenue, descending)**:
-
-| Product | Company Size (Market Cap / Valuation / Revenue) | Focus & Core Features | Modeling & Mining Capabilities | Pricing & Starting Tiers | Free Tier & Free Trial Limits |
-|:---|:---|:---|:---|:---|:---|
-| **[SAP Signavio](https://signavio.com)** | **~$280B+ Parent Market Cap** (NYSE: SAP; €34B+ SAP annual revenue) | 🔵 Enterprise Process Transformation Suite uniting **Process Intelligence** (process mining), **Process Manager** (BPMN 2.0 modeling), Process Governance, and Journey Modeler. | Native SAP S/4HANA & ERP connectors, BPMN 2.0, DMN, conformance checking & simulation | **Custom enterprise pricing** (Modular SaaS licensing by modeler/viewer seats & data volume) | **30-day free trial** of SAP Signavio Process Transformation Suite |
-| **[IBM Process Mining](https://ibm.com)** | **~$200B+ Market Cap** (NYSE: IBM; $62B+ annual revenue) | 🔷 Enterprise process mining and digital twin of an organization (DTO) platform combining event-log discovery, task mining, and **IBM Cloud Pak for Business Automation**. | Automated process discovery, BPMN export, multi-level process mining & ROI simulation | **Custom enterprise pricing** (Licensed by Virtual Processor Cores / Resource Units or SaaS seats) | **30-day free trial** on IBM Cloud with sample order-to-cash & P2P event logs |
-| **[Celonis](https://celonis.com)** | **$13B Valuation** ($1.4B+ raised, Series D unicorn; market leader) | 🌟 The pioneer and market leader in **Process Mining & Process Intelligence** featuring the **Process Intelligence Graph**, Object-Centric Process Mining (OCPM), and AI Action Flows. | 100+ ERP/CRM connectors (`SAP`, `Oracle`, `Salesforce`, `ServiceNow`), PQL & AI agents | **Custom enterprise pricing** (Typically **$50,000–$250,000+/year** based on processes & data volume) | **Permanent Free Academic / Developer Plan** (**Celonis Academic** & **Celonis Free Plan** for learning/POCs) |
-| **[UiPath Process Mining](https://uipath.com)** | **~$7B+ Market Cap** (NYSE: PATH; $1.4B+ annual revenue) | 🤖 End-to-end **Process Mining & Task Mining** integrated directly into the UiPath Agentic Automation platform to discover, quantify, and trigger RPA/AI automations. | ERP/CRM log connectors + desktop Task Mining + automated UiPath workflow generation | **Custom enterprise pricing** (Licensed via UiPath Automation Cloud Platform Units) | **Free Community Edition** (UiPath Automation Cloud free tier; Process Mining via enterprise trial) |
-| **[Pega Platform](https://pega.com)** | **~$6B+ Market Cap** (NASDAQ: PEGA; $1.5B+ annual revenue) | 🏛️ Enterprise low-code BPM, dynamic case management, and **Pega Process AI** decisioning suite built for complex banking, insurance, healthcare, and telecom workflows. | Situational Layer Cake architecture, dynamic case management, real-time AI decisioning | **Custom enterprise pricing** (Starts **~$35–$90+/user/month** for basic cases; enterprise tier custom) | **Free Community Edition** (**Pega Platform Community Edition** sandbox for developers) |
-| **[Appian](https://appian.com)** | **~$2.5B+ Market Cap** (NASDAQ: APPN; $600M+ annual revenue) | ⚡ Low-code enterprise process automation platform unifying **Appian Process Mining**, BPMN workflow orchestration, RPA, Data Fabric, and generative AI skills. | Integrated Process Mining, Data Fabric virtualization, BPMN 2.0 & case management | **Custom enterprise pricing** (Standard per-user licensing starting **~$75/user/month**; enterprise custom) | **Free Community Edition** (**Appian Community Edition** persistent developer workspace) |
+## Top Business Process Management (BPM) & Process Mining Ecosystem
+
+
+
+<div align="center">
+
+
+
+<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
+
+[![Awesome](https://awesome.re)](https://github.com)
+
+[![GitHub_Stars](https://shields.io)](https://github.com)
+
+[![GitHub forks](https://shields.io)](https://github.com)
+
+[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
+
+[![License: MIT](https://shields.io)](LICENSE)
+
+<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
+
+
+
+</div>
+
+
+
+---
+
+
+
+# 🚀 Awesome Business Process Management & Mining
+
+
+
+> 🌟 A curated directory of leading enterprise Process Mining & Process Intelligence platforms, low-code BPM workflow suites, open-source BPMN 2.0 / DMN execution engines, Python/Java process mining libraries (`PM4Py`, `ProM`, `Apromore`), and visual BPMN modelers for **Process Discovery & Conformance Checking**, **Workflow Orchestration**, and **AI-Driven Operational Automation**.
+
+
+
+---
+
+
+
+## 📌 Overview
+
+
+
+As enterprises combine empirical event-log discovery (**Process Mining & Task Mining**) with executable workflow orchestration (**BPMN 2.0 / DMN / CMMN**), **Business Process Management (BPM) & Process Mining** reveals hidden bottlenecks across ERP/CRM event logs and automates end-to-end order-to-cash, procure-to-pay, and customer onboarding processes.
+
+
+
+This repository tracks the end-to-end BPM and process mining stack:
+
+- ☁️ **SaaS / Hosted Platforms**: Enterprise Process Mining & Process Intelligence leaders (**Celonis**, **SAP Signavio**, **IBM Process Mining**, **UiPath Process Mining**) and low-code BPM & workflow automation suites (**Pega Platform**, **Appian**, **Nintex Process Platform / Promapp**, **Pipefy**, **Kissflow**, **ProcessMaker**).
+
+- 🛠️ **Open-Source GitHub Projects**: Cloud-native BPMN 2.0 & DMN workflow engines (**Camunda / Zeebe**, **Flowable**, **Activiti**, **jBPM**, **Kogito**, **SpiffWorkflow**, **Imixs-Workflow**, **Bonita**), open-source process mining suites & Python libraries (**PM4Py**, **ProM**, **Apromore**, **bupaR**), and web BPMN/DMN visual modelers (**bpmn.io / bpmn-js**, **ELK**).
+
+- 📑 **Process & Event-Log Standards**: Open specifications (`BPMN 2.0`, `DMN 1.3`, `CMMN 1.1`, `XES — IEEE 1849`, `OCEL 2.0 — Object-Centric Event Logs`) enabling vendor-neutral process modeling, conformance checking, and multi-object process discovery.
+
+
+
+---
+
+
+
+## 📑 Table of Contents
+
+
+
+- [💡 What is BPM & Process Mining?](#-what-is-bpm--process-mining)
+
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+
+  - [Top Open-Source Repositories (Ranked by Stars)](#-top-open-source-repositories-ranked-by-stars)
+
+- [📈 Star History](#-star-history)
+
+- [💖 Support](#-support)
+
+- [🤝 How to Contribute](#-how-to-contribute)
+
+- [⚖️ Disclaimer](#️-disclaimer)
+
+
+
+---
+
+
+
+## 💡 What is BPM & Process Mining?
+
+
+
+| Discipline / Layer | Core Standards & Models | Primary Focus |
+
+|:---|:---|:---|
+
+| **Process & Task Mining** | `XES`, `OCEL 2.0`, ERP/CRM Event Logs | 🔍 Reconstructing "as-is" process graphs from real IT system timestamps (`SAP`, `Salesforce`, `ServiceNow`) to detect rework loops, bottlenecks, and SLA breaches. |
+
+| **BPM & Workflow Automation** | `BPMN 2.0`, `DMN` Decision Tables, Case Mgmt | ⚙️ Designing, orchestrating, and automating human + system + AI agent workflows with approval routing, SLAs, and audit trails (`Camunda`, `Appian`, `Pega`). |
+
+| **Open-Source Process Mining & Engines** | `PM4Py`, `bpmn-js`, `Flowable`, `SpiffWorkflow` | 🛠️ Running self-hosted BPMN execution engines and Python/R process discovery algorithms (`Alpha Miner`, `Inductive Miner`, conformance checking) with full source control. |
+
+
+
+---
+
+
+
+## 📊 Sector Overview & Market Dynamics
+
+
+
+> The combined global Business Process Management (BPM) and Process Mining software market exceeds **$20 billion** annually and is rapidly converging around **AI Agent Orchestration** and **Object-Centric Process Mining (OCPM)**. Enterprise process intelligence is led by **Celonis** ($13B valuation), **SAP Signavio**, **IBM Process Mining**, and **UiPath**, while **Pega Platform**, **Appian**, **Nintex**, **Pipefy**, **Kissflow**, and **ProcessMaker** power low-code workflow automation—and **Camunda**, **Flowable**, **bpmn-js**, and **PM4Py** anchor the open-source BPMN and process mining ecosystem.
+
+
+
+---
+
+
+
+## ☁️ SaaS / Hosted Platforms
+
+
+
+Below is a detailed comparison of commercial SaaS platforms for Process Mining, Process Intelligence, and Business Process Management (BPM). Companies are **sorted by size (market cap/valuation/revenue, descending)**:
+
+
+
+| Product | Company Size (Market Cap / Valuation / Revenue) | Focus & Core Features | Modeling & Mining Capabilities | Pricing & Starting Tiers | Free Tier & Free Trial Limits |
+
+|:---|:---|:---|:---|:---|:---|
+
+| **[SAP Signavio](https://signavio.com)** | **~$280B+ Parent Market Cap** (NYSE: SAP; €34B+ SAP annual revenue) | 🔵 Enterprise Process Transformation Suite uniting **Process Intelligence** (process mining), **Process Manager** (BPMN 2.0 modeling), Process Governance, and Journey Modeler. | Native SAP S/4HANA & ERP connectors, BPMN 2.0, DMN, conformance checking & simulation | **Custom enterprise pricing** (Modular SaaS licensing by modeler/viewer seats & data volume) | **30-day free trial** of SAP Signavio Process Transformation Suite |
+
+| **[IBM Process Mining](https://ibm.com)** | **~$200B+ Market Cap** (NYSE: IBM; $62B+ annual revenue) | 🔷 Enterprise process mining and digital twin of an organization (DTO) platform combining event-log discovery, task mining, and **IBM Cloud Pak for Business Automation**. | Automated process discovery, BPMN export, multi-level process mining & ROI simulation | **Custom enterprise pricing** (Licensed by Virtual Processor Cores / Resource Units or SaaS seats) | **30-day free trial** on IBM Cloud with sample order-to-cash & P2P event logs |
+
+| **[Celonis](https://celonis.com)** | **$13B Valuation** ($1.4B+ raised, Series D unicorn; market leader) | 🌟 The pioneer and market leader in **Process Mining & Process Intelligence** featuring the **Process Intelligence Graph**, Object-Centric Process Mining (OCPM), and AI Action Flows. | 100+ ERP/CRM connectors (`SAP`, `Oracle`, `Salesforce`, `ServiceNow`), PQL & AI agents | **Custom enterprise pricing** (Typically **$50,000–$250,000+/year** based on processes & data volume) | **Permanent Free Academic / Developer Plan** (**Celonis Academic** & **Celonis Free Plan** for learning/POCs) |
+
+| **[UiPath Process Mining](https://uipath.com)** | **~$7B+ Market Cap** (NYSE: PATH; $1.4B+ annual revenue) | 🤖 End-to-end **Process Mining & Task Mining** integrated directly into the UiPath Agentic Automation platform to discover, quantify, and trigger RPA/AI automations. | ERP/CRM log connectors + desktop Task Mining + automated UiPath workflow generation | **Custom enterprise pricing** (Licensed via UiPath Automation Cloud Platform Units) | **Free Community Edition** (UiPath Automation Cloud free tier; Process Mining via enterprise trial) |
+
+| **[Pega Platform](https://pega.com)** | **~$6B+ Market Cap** (NASDAQ: PEGA; $1.5B+ annual revenue) | 🏛️ Enterprise low-code BPM, dynamic case management, and **Pega Process AI** decisioning suite built for complex banking, insurance, healthcare, and telecom workflows. | Situational Layer Cake architecture, dynamic case management, real-time AI decisioning | **Custom enterprise pricing** (Starts **~$35–$90+/user/month** for basic cases; enterprise tier custom) | **Free Community Edition** (**Pega Platform Community Edition** sandbox for developers) |
+
+| **[Appian](https://appian.com)** | **~$2.5B+ Market Cap** (NASDAQ: APPN; $600M+ annual revenue) | ⚡ Low-code enterprise process automation platform unifying **Appian Process Mining**, BPMN workflow orchestration, RPA, Data Fabric, and generative AI skills. | Integrated Process Mining, Data Fabric virtualization, BPMN 2.0 & case management | **Custom enterprise pricing** (Standard per-user licensing starting **~$75/user/month**; enterprise custom) | **Free Community Edition** (**Appian Community Edition** persistent developer workspace) |
+
 | **[Nintex (Process Platform & Promapp)](https://nintex.com)** | **~$2B+ Valuation** (PE-backed by TPG; global process management leader) | 🧭 End-to-end process intelligence and workflow automation combining **Nintex Process Manager (Promapp)** visual process mapping with low-code workflows and e-sign. | Collaborative process mapping, BPMN export, SharePoint/Salesforce/M365 workflow automation | **Custom / Tiered pricing** (Process Manager starts **~$850–$1,000+/month**; Automation from **~$25K/yr**) | **14-day free trial** with full access to Process Manager (Promapp) and workflow designer |
